@@ -1,0 +1,35 @@
+{
+  "plans": [
+    {
+      "name": "Free",
+      "price": 0,
+      "currency": "eur",
+      "frequency": "monthly",
+      "limits": {
+        "minutes": 30,
+        "docs": 5
+      },
+      "features": [
+        "Basic analysis (Summary, Keywords, Sentiment)",
+        "CSV Export",
+        "Community support"
+      ]
+    },
+    {
+      "name": "Pro",
+      "price": 19,
+      "currency": "eur",
+      "frequency": "monthly",
+      "stripe_price_id": "price_... (replace with your actual ID)",
+      "limits": {
+        "minutes": 600,
+        "docs": 500
+      },
+      "features": [
+        "Everything in Free",
+        "Advanced analysis (coming soon)",
+        "Priority support"
+      ]
+    }
+  ]
+}
